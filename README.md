@@ -281,3 +281,19 @@ Combining these variables would make it possible to test the explanations identi
 ### Final Takeaway
 
 Historical payroll data can reveal useful seasonal patterns and generate business hypotheses, but additional operational data would be necessary before making concrete staffing or workforce-demand predictions.
+
+
+
+## AI Assistance & Transparency
+
+AI tools were used as a support resource during this project.
+
+AI assistance was used to help:
+
+- Convert information from individual paystubs into a structured Excel dataset
+- Transform the cleaned dataset into SQL-ready schema and INSERT statements
+- Organize and refine written explanations for clarity and conciseness
+
+The analysis decisions, interpretation of results, Tableau visualizations, SQL queries, business conclusions, and final project direction were completed and reviewed by me.
+
+AI was used to improve efficiency and presentation, not to replace the analytical process.
