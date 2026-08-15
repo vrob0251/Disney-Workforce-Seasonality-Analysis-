@@ -1,63 +1,61 @@
-# Walt Disney World Workforce Seasonality & Demand Analysis
+# Walt Disney World Workforce Seasonality and Demand Analysis
 
 ## Project Overview
 
-This project analyzes several years of my personal Walt Disney World payroll history to identify recurring busy and slow periods and explore whether historical work patterns can help indicate potential future workforce activity.
+This project examines several years of historical work patterns to identify recurring periods of higher and lower payroll activity. The published dataset was modeled on real paystubs from Walt Disney World Food and Beverage and Merchandise roles. Exact pay amounts were replaced with randomized values, and identifying details were removed for privacy. The dataset does not represent any employee's actual compensation.
 
-Because I do not have access to internal Disney attendance, staffing, scheduling, sales, or labor-demand data as a Cast Member, I used my personal payroll records as an accessible substitiute for workforce activity.
+Internal Disney attendance, sales, staffing, scheduling, and labor demand data were not available for this project. A privacy adjusted payroll dataset was used as an accessible way to practice trend and seasonality analysis.
 
-The goal is to identify seasonal trends, compare high- and low-activity periods, and explore whether periods of increased activity may be associated with greater staffing demand and potentially more available shifts.
+The analysis compares monthly, quarterly, and yearly trends and considers whether periods of higher payroll activity may be connected to greater work opportunities. These relationships are treated as possibilities rather than confirmed measures of Disney business activity.
 
 ## Objective
 
-The objective of this project is to:
+This project aims to:
 
-- Identify recurring busy and slow periods
-- Compare monthly and year-over-year trends
-- Explore seasonal workforce patterns
-- Forecast possible future high- and low-activity periods
-- Estimate when additional shifts may be more likely to become available
+- Identify recurring periods of higher and lower payroll activity
+- Compare monthly, quarterly, seasonal, and yearly trends
+- Examine differences between Food and Beverage and Merchandise roles
+- Explore possible future periods of higher and lower activity
+- Consider when additional work opportunities may be more likely
 
 ## Business Questions
 
-- When do historical work patterns suggest higher and lower activity?
-- Are there seasonal patterns that repeat from year to year?
-- Which months or periods consistently show higher work/payroll activity?
-- Can historical trends help estimate future busy and slow periods?
-- Do higher-activity periods appear to align with greater work opportunities?
+- When do historical work patterns show higher and lower activity?
+- Do any seasonal patterns repeat across multiple years?
+- Which months and quarters show the highest payroll activity?
+- Can past patterns help estimate future periods of higher or lower activity?
+- Does higher payroll activity appear to align with greater work opportunities?
 
 ## Tools Used
 
 - Microsoft Excel
+- SQL through DB Fiddle
 - Tableau
-- SQL (DB Fiddle)
 - Lucidchart
 - GitHub
 
 ## Dataset
 
-The dataset contains 215 historical payroll records from 2022 through 2026. :contentReference[oaicite:0]{index=0}
+The dataset contains 215 records modeled on real paystubs from 2022 to 2026. Dates, role categories, and general work patterns were retained for the analysis. AI was used to generate randomized replacement values for the exact pay amounts, and identifying details were removed before publication.
 
-The original data was created from my personal Walt Disney World payroll history and cleaned before being used for analysis.
+The replacement values were created within a controlled range to support trend, seasonality, and role comparisons without displaying actual compensation. They should not be interpreted as an accurate record of any employee's pay.
 
-Personally identifiable information and unnecessary sensitive payroll information were removed before publication.
+Fields used in the analysis include:
 
-Key fields used in the analysis include:
-
-- Paystub ID
-- Pay Date
+- Record ID
+- Pay date
 - Year
 - Month
 - Quarter
 - Week
-- Period Start
-- Period End
-- Gross Pay
-- Role / Department
+- Period start
+- Period end
+- Randomized payroll value
+- Role or department
 
-## Data Availability & Limitations
+## Data Availability and Limitations
 
-As a Walt Disney World Cast Member, I do not have access to many of the internal datasets that would normally be used to measure business activity, such as:
+This project does not use internal Disney data that would normally be needed to measure business or workforce demand. Unavailable information includes:
 
 - Park attendance
 - Sales volume
@@ -65,235 +63,205 @@ As a Walt Disney World Cast Member, I do not have access to many of the internal
 - Staffing demand
 - Scheduling data
 - Shift availability
+- Scheduled labor hours
 
-Because of this limitation, I used my personal historical payroll records as an accessible proxy for workforce activity.
+The dataset can be used to practice comparing work and payroll patterns, but higher activity does not mean Walt Disney World was busier. The source patterns may also have been affected by availability, time off, overtime, pay changes, special payments, and differences between roles.
 
-Higher payroll does not necessarily mean that Walt Disney World was busier. Payroll may also be affected by factors such as school (I was obtaining my Mater's at the time), personal availability, time off, overtime, pay increases, and special payments.
+The dataset includes a transition from Food and Beverage to Merchandise in October 2025. These roles may differ in shift length, scheduling patterns, staffing needs, and overtime availability. Changes after October 2025 may therefore reflect the role transition rather than a change in overall Disney business activity.
 
-Another important consideration is that my role changed during the analysis period. In October 2025, I transitioned from Food & Beverage to Merchandise.
+Because the published pay amounts were randomized for privacy, the results should be treated as an illustrative portfolio analysis. They should not be used to estimate actual employee compensation or make claims about Disney workforce demand.
 
-Because the two roles may differ in scheduling patterns, staffing needs, hours worked, and seasonal demand, changes in payroll after October 2025 may partly reflect this role transition rather than changes in overall Walt Disney World business activity.
-
-For this reason, the analysis considers role changes when interpreting trends and avoids treating all payroll fluctuations as direct indicators of business volume.
-
-This project therefore focuses on identifying patterns and possible relationships rather than claiming that payroll directly represents official Walt Disney World attendance, staffing, or operational demand.
+The project identifies trends and possible relationships. It does not claim that payroll activity directly represents official Disney attendance, staffing, scheduling, or operational demand.
 
 ## Analysis Workflow
 
-The project follows the following analytical process:
+The project followed this process:
 
-1. Collect historical payroll records
-2. Clean and organize the data in Microsoft Excel
-3. Remove sensitive and personally identifiable information
-4. Create time-based fields such as year, month, quarter, and week
-5. Add role information to account for the October 2025 transition from Food & Beverage to Merchandise
-6. Use SQL to summarize and compare historical trends
-7. Analyze seasonal patterns and year-over-year changes
-8. Build visualizations and forecasts in Tableau
-9. Identify potential high- and low-activity periods
-10. Explore when additional work opportunities may be more likely
-11. Develop business insights and recommendations
+1. Collected historical paystub information
+2. Removed identifying and sensitive information
+3. Replaced exact pay amounts with randomized values for privacy
+4. Organized the data in Microsoft Excel
+5. Created fields for year, month, quarter, and week
+6. Added role information to account for the October 2025 transition
+7. Used SQL to summarize and compare historical patterns
+8. Examined monthly, quarterly, seasonal, and yearly changes
+9. Built Tableau charts and forecasts
+10. Compared higher and lower activity periods
+11. Developed findings, limitations, and recommendations
 
-## Planned Tableau Analysis
+## Tableau Analysis
 
-The Tableau dashboard will focus on:
+The Tableau dashboard examines:
 
-- Gross pay trends over time
+- Randomized payroll values over time
 - Monthly and seasonal patterns
-- Year-over-year comparisons
-- High-activity vs. low-activity periods
-- Food & Beverage vs. Merchandise trends
-- Forecasted future activity
-- Potential periods of increased shift availability
-- (added) Relationship between weather and activity.
-- (added) An overall analysis 
+- Yearly comparisons
+- Higher and lower activity periods
+- Food and Beverage and Merchandise trends
+- Forecasted activity
+- Possible periods of increased work opportunities
+- Weather patterns alongside payroll activity
+- Overall findings and limitations
 
 ## SQL Analysis
 
-SQL will be used to summarize and compare historical payroll activity, including:
+SQL was used to compare:
 
-- Average gross pay by year
-- Average gross pay by month
-- Quarterly trends
-- Year-over-year comparisons
+- Average randomized payroll value by year
+- Average randomized payroll value by month
+- Quarterly patterns
+- Yearly changes
 - Highest and lowest activity periods
-- Trends by role / department
+- Results by role or department
 
 ## Analysis Workflow Diagram
 
-A Lucidchart workflow will be used to document the data-to-decision process:
+The Lucidchart workflow documents the following process:
 
-Personal Payroll Records
-→ Data Cleaning in Excel
-→ Data Preparation
-→ SQL Analysis
-→ Trend & Seasonality Analysis
-→ Tableau Visualization
-→ High vs. Low Payroll Activity Identification
-→ Potential Shift Availability Insights
+Historical Paystub Information
 
-## Key Findings
+Randomized and Deidentified Dataset
 
-This section will be completed after the Tableau and SQL analysis is finalized.
+Data Cleaning in Excel
 
-Potential findings will focus on:
+SQL Analysis
 
-- Recurring high-activity periods
-- Recurring low-activity periods
-- Seasonal patterns
-- Year-over-year changes
-- Differences between Food & Beverage and Merchandise
-- Potential future periods of increased workforce activity
+Trend and Seasonality Analysis
 
-## Business Recommendations
+Tableau Visualization
 
-This section will be completed after the analysis is finalized.
+Higher and Lower Activity Comparison
 
-Recommendations may explore how historical workforce patterns could be combined with additional operational data, such as attendance, weather, holidays, special events, and park hours, to improve forecasting of staffing demand.
+Possible Work Opportunity Findings
 
-The analysis may also help identify periods when Cast Members seeking additional hours could be more likely to find available shifts.
+## Key Findings, Overall Analysis, and Recommendations
 
-## Disclaimer
-
-This is an independent portfolio project based on my personal historical payroll data.
-
-It does not represent official Walt Disney World attendance, labor, scheduling, staffing, financial, or operational data.
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-## Key Findings, Overall Analysis & Recommendations
-
-### 1. When do historical work patterns suggest higher and lower activity?
+### 1. When do historical work patterns show higher and lower activity?
 
 Payroll activity was highest during late spring and early summer.
+
+The published dataset showed the following average monthly values:
 
 - June: approximately $838
 - May: approximately $717
 - February: approximately $425
 - October: approximately $481
 
-Quarterly results showed a similar pattern, with Q2 (April–June) as the strongest period and Q1 (January–March) as the weakest.
+Quarterly results followed a similar pattern. The second quarter, covering April through June, showed the highest activity. The first quarter, covering January through March, showed the lowest.
 
----
+These figures come from the randomized public dataset and do not represent actual employee compensation.
 
-### 2. Are there seasonal patterns that repeat from year to year?
+### 2. Do seasonal patterns repeat from year to year?
 
-Some seasonal patterns appeared across multiple years, although they were not perfectly consistent.
+Some patterns appeared across multiple years, but they were not fully consistent.
 
-June generally showed stronger payroll activity, especially from 2023–2025, while February was weaker in earlier years. May also showed higher activity in 2024 and 2025.
+June generally showed stronger payroll activity from 2023 through 2025. February was weaker in earlier years, while May showed higher activity in 2024 and 2025.
 
-Overall, the data suggests some recurring seasonality, but the patterns are too inconsistent to conclude that seasonality alone drives payroll activity.
+The results suggest some seasonality, but the pattern is not consistent enough to conclude that the season alone explains changes in payroll activity.
 
----
+### 3. Which months and quarters show the highest activity?
 
-### 3. Which months or periods consistently show higher work/payroll activity?
+The three months with the highest average values in the published dataset were:
 
-The three months with the highest average gross pay were:
+1. June at approximately $838
+2. May at approximately $717
+3. December at approximately $648
 
-1. June — approximately $838
-2. May — approximately $717
-3. December — approximately $648
+The second quarter was the strongest quarter overall.
 
-Q2 (April–June) was also the strongest quarter overall.
+December should be interpreted carefully because the source records included payments outside the usual payroll cycle that were connected to pay changes. Those payments may have raised the monthly average.
 
-December should be interpreted carefully because it included off-cycle payments related to pay raises, which may have increased the monthly average.
+All published amounts were randomized for privacy and should only be used to compare patterns within the project.
 
----
+### 4. Can historical trends help estimate future activity?
 
-### 4. Can historical trends help estimate future busy and slow periods?
-
-Historical trends can provide a starting point for estimating higher- and lower-activity periods.
+Past patterns can provide a starting point for identifying periods that may show higher or lower activity.
 
 Based on this dataset:
 
-- May and June may be worth watching for higher activity.
-- February and portions of the fall may indicate lower activity.
+- May and June may be worth monitoring for higher activity
+- February and parts of the fall may show lower activity
 
-However, without additional operational data, nothing can be considered concrete or guaranteed.
+These results are not guaranteed forecasts. A stronger forecast would require park attendance, scheduled labor hours, holidays, special events, operating hours, weather, and staffing information by department.
 
-A stronger forecast would require additional information such as park attendance, scheduled labor hours, holidays, special events, park hours, weather, and department-level staffing needs.
+The payroll patterns should therefore be treated as early indicators rather than confirmed predictions of future Disney activity.
 
-For this reason, these payroll trends are best used as an early indicator rather than a definitive forecast of future Walt Disney World activity.
+### 5. Does higher activity appear to align with greater work opportunities?
 
----
+Higher payroll values may reflect longer hours or greater access to work opportunities, but this cannot be confirmed without shift availability, scheduled hours, or staffing demand data.
 
-### 5. Do higher-activity periods appear to align with greater work opportunities?
-
-Higher gross pay may reflect periods when I worked more hours or had greater access to work opportunities, but this cannot be confirmed without actual shift availability or staffing-demand data.
-
-Average gross pay was approximately:
+Average values in the randomized dataset were approximately:
 
 - Quick Service: $582
-- Merchandise HOH: $652
+- Merchandise Heart of House: $652
 
-Based on my personal work experience, HOH Merchandise shifts are generally longer and overtime opportunities are more common, which may help explain the increase after my October 2025 transition.
+The source work patterns suggest that Merchandise Heart of House shifts may be longer and may offer more overtime opportunities. This could help explain the increase after the October 2025 role transition.
 
-Because the Merchandise portion of the dataset covers a much shorter period, this should not be interpreted as proof that Merchandise always provides more hours.
-
----
+The Merchandise records cover a much shorter period than the Quick Service records. The comparison does not prove that Merchandise always provides more hours or higher pay.
 
 ## Weather and Payroll Activity
 
-The Tableau analysis also explored the relationship between weather patterns and payroll activity.
+The Tableau analysis also compared weather patterns with payroll activity.
 
-Some higher-payroll periods appeared during the warmer and wetter portions of the year, but these months also overlap with summer travel and other seasonal factors.
+Some higher activity periods appeared during warmer and wetter parts of the year. However, those months also overlap with summer travel, school breaks, and other seasonal factors.
 
-Because weather was analyzed alongside seasonality rather than isolated as an independent variable, the analysis does not prove that weather directly causes higher or lower payroll activity.
+Weather was reviewed alongside seasonality rather than tested as an independent cause. The analysis does not show that weather directly caused higher or lower payroll activity.
 
-More detailed daily weather, attendance, scheduling, and staffing data would be needed to determine whether a meaningful relationship exists.
-
----
+Daily weather, attendance, scheduling, and staffing data would be needed to test whether a meaningful relationship exists.
 
 ## Overall Interpretation
 
-The strongest pattern in the analysis was increased payroll activity during late spring and early summer.
+The clearest pattern was higher payroll activity during late spring and early summer.
 
-One possible explanation is the school calendar. By May and June, more students and families are entering summer break, which may contribute to increased tourism and activity in Central Florida.
+One possible explanation is the school calendar. May and June mark the beginning of summer break for many students and families, which may contribute to increased Central Florida tourism. Lower activity around August and September may be related to the start of the school year and a decline in family travel.
 
-The lower activity seen around August and September may also relate to the beginning of the school year, when family travel may decrease.
+Holiday travel may influence November, while October includes competing seasonal events throughout the Orlando area. These explanations are reasonable possibilities, but the dataset does not prove that they caused the observed changes.
 
-November may be influenced by Thanksgiving and family travel patterns.
-
-October is also unique. Although Walt Disney World offers Halloween events, Universal Orlando is a major competitor for Halloween tourism and entertainment, which may influence where visitors spend their time during that season.
-
-These explanations are based on the patterns in the data and my personal experience working in the Orlando theme park environment.
-
-The payroll dataset alone cannot prove that these factors caused the observed patterns.
-
----
+The findings are best understood as business questions that could be tested with better operational data.
 
 ## Recommendations
 
-Future analysis should combine payroll trends with additional data such as:
+Future analysis should combine the payroll patterns with:
 
 - Park attendance and tourism levels
 - Actual staffing and shift availability
 - Scheduled labor hours and overtime opportunities
 - School calendars and major holidays
-- Disney and competitor special events
+- Disney and competitor events
 - Park operating hours
 - Historical weather conditions
-- Department-level staffing demand
+- Staffing demand by department
 
-Combining these variables would make it possible to test the explanations identified in this project and build a stronger forecasting model for workforce demand and potential shift availability.
+Adding these sources would allow the seasonal explanations to be tested more directly and could support a stronger workforce demand forecast.
 
-### Final Takeaway
+## Final Takeaway
 
-Historical payroll data can reveal useful seasonal patterns and generate business hypotheses, but additional operational data would be necessary before making concrete staffing or workforce-demand predictions.
+This project shows how Excel, SQL, Tableau, and basic statistical analysis can be used together to clean data, compare time periods, build visualizations, and explain business findings. The randomized payroll values made it possible to demonstrate the full analysis process without publishing actual compensation.
 
+The results are useful as an example of trend and seasonality analysis, but they are not evidence of Disney attendance, staffing demand, or future shift availability. A reliable workforce forecast would require official attendance, scheduling, labor, and operating data.
 
+The main value of the project is the analytical process: defining business questions, preparing imperfect data, testing possible explanations, recognizing limitations, and identifying the information needed for a better decision.
 
-## AI Assistance & Transparency
+## Disclaimer
 
-AI tools were used as a support resource during this project.
+This is an independent portfolio project using a privacy adjusted dataset modeled on real historical paystubs. AI was used to replace exact pay amounts with randomized values, and identifying details were removed before publication. The published values do not represent any employee's actual compensation.
 
-AI assistance was used to help:
+Dates, role categories, and general work patterns were retained only to support the project structure. Because the payroll values were randomized, the findings are illustrative and should not be used to evaluate actual pay, employee performance, Disney business activity, or workforce demand.
 
-- Convert information from individual paystubs into a structured Excel dataset
-- Transform the cleaned dataset into SQL-ready schema and INSERT statements
-- Organize and refine written explanations for clarity and conciseness
+The project does not contain or represent official Walt Disney World attendance, sales, financial, staffing, scheduling, labor demand, or operational data. Walt Disney World did not provide the dataset, sponsor the project, or approve the analysis. All company names are used only to describe the project context.
 
-The analysis decisions, interpretation of results, Tableau visualizations, SQL queries, business conclusions, and final project direction were completed and reviewed by me.
+## AI Assistance and Transparency
 
-AI was used to improve efficiency and presentation, not to replace the analytical process.
+AI tools were used to support parts of the project, including:
+
+- Organizing information from individual paystubs into a structured Excel dataset
+- Generating randomized replacement values for exact pay amounts before publication
+- Removing or replacing information that could identify an individual employee
+- Converting the cleaned data into a SQL ready structure and insert statements
+- Improving written explanations for clarity and organization
+
+The randomized values were created for privacy and do not represent actual compensation. Dates, role categories, and the general structure of the dataset were retained so the project could still demonstrate data cleaning, SQL analysis, Tableau visualization, and business communication.
+
+The SQL queries, Tableau dashboard, analysis decisions, interpretation of results, business conclusions, and final project direction were completed and reviewed by the project author.
+
+AI supported data preparation, privacy protection, and writing. It did not replace the analysis or decision making process.
